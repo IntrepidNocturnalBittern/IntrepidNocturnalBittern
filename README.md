@@ -1,16 +1,13 @@
-## Hi there 👋
+# Sup, I'm IntrepidNocturnalBittern 🚀
 
-<!--
-**IntrepidNocturnalBittern/IntrepidNocturnalBittern** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer. Ship small, ship often.
 
-Here are some ideas to get you started:
+Yo, I'm an indie hacker. Coding in Python. Native Romanian, fluent Croatian. Loves baking bread. 🎯 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Beyond code:** Into music and yoga. Trying to keep the plants alive.
+
+**Tech I use:** Python & Flask, PHP, HTML & CSS, Python & SQL, TypeScript & React, C++
+
+**Fun fact:** I name my servers after Greek gods.
+
+**A few things about me:** Freelance developer · Python & PyTorch.
